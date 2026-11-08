@@ -1,0 +1,2 @@
+pedidos-1    | 2026-11-08T05:54:46.609Z ERROR 1 --- [pedidos] [nio-8081-exec-9] [504f07c2dc7a367c7ad0ea7ce27bf191-bb2f38e2d21badbf] e.u.dyas.tienda.comun.ManejadorErrores   : Error al atender la solicitud: El inventario respondió 500
+inventario-1 | 2026-11-08T05:54:46.607Z ERROR 1 --- [inventario] [nio-8082-exec-1] [504f07c2dc7a367c7ad0ea7ce27bf191-4304f7c08b81e619] e.u.dyas.tienda.comun.ManejadorErrores   : Error al atender la solicitud: Falla simulada en el servicio de inventario

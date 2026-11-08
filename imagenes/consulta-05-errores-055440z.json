@@ -1,0 +1,1 @@
+{"status":"success","data":{"resultType":"vector","result":[{"metric":{"application":"inventario"},"value":[1794117280,"0.30454545454545456"]},{"metric":{"application":"pedidos"},"value":[1794117280,"0.15000000000000002"]}]}}
